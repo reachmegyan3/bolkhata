@@ -224,4 +224,8 @@ Browsers allow the microphone only on `localhost` or `https`. To test on a phone
 
 ## Built with Wispr Flow
 
-<!-- TODO: describe how you used Wispr Flow (e.g. dictated prompts and docs). Only write what you actually did. -->
+This project was built by voice, the same way a shopkeeper would use BolKhata.
+
+- **Round 1:** the Idea, Prompt and Impact answers were dictated with Wispr Flow.
+- **Round 2:** features, bug reports and fixes were explained to the AI coding assistant by speaking
+  through Wispr Flow, in a mix of Hindi and English, instead of typing them.
