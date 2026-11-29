@@ -22,7 +22,7 @@ docker compose up --build
 ```
 
 Open **http://localhost:3000** in **Chrome or Edge**, allow the microphone, tap the mic and speak.
-No `.env` file and no API keys are needed. The app starts with 3 sample customers.
+No `.env` file and no API keys are needed. The app starts with demo data: customers, stock, suppliers, bills and a hotel.
 
 | Feature | Without keys (default) | With keys (optional, see `.env.example`) |
 |---|---|---|
