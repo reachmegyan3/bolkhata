@@ -16,7 +16,7 @@ Entry for **India Runs on Voice** (Scaler × Wispr Flow), Track 04 · Small Busi
 ## Run it (one command, no keys needed)
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/reachmegyan3/bolkhata.git
 cd bolkhata
 docker compose up --build
 ```
