@@ -1,0 +1,26 @@
+services:
+  bolkhata:
+    build: .
+    ports:
+      - "3000:3000"            # open http://localhost:3000
+    environment:
+      # All optional. The app starts and works without any of them.
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://generativelanguage.googleapis.com/v1beta/openai/}
+      LLM_MODEL: ${LLM_MODEL:-gemini-2.5-flash}
+      SHOP_NAME: ${SHOP_NAME:-BolKhata Kirana Store}
+      SHOP_CITY: ${SHOP_CITY:-}
+      SHOP_GSTIN: ${SHOP_GSTIN:-}
+      SHOP_UPI_ID: ${SHOP_UPI_ID:-}
+      SHOP_UPI_ACCOUNTS: ${SHOP_UPI_ACCOUNTS:-}
+      PAYMENTS_WEBHOOK_SECRET: ${PAYMENTS_WEBHOOK_SECRET:-}
+      RAZORPAY_WEBHOOK_SECRET: ${RAZORPAY_WEBHOOK_SECRET:-}
+      DEMO_PAYMENTS: ${DEMO_PAYMENTS:-on}
+      DEMO_DATA: ${DEMO_DATA:-on}
+    volumes:
+      - bolkhata-data:/data    # ledger survives restarts
+    restart: unless-stopped
+
+volumes:
+  bolkhata-data:
