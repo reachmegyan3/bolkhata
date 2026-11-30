@@ -11,11 +11,7 @@ payment, stock that updates itself, supplier deliveries with GSTIN, and a hotel 
 run a kirana, a hotel or a bar from the same app and ask in the morning:
 *"Suno BolKhata, Sea View mein aaj kitne check-in hue?"*
 
-<<<<<<< Updated upstream
 Entry for **India Runs on Voice** (Scaler × Wispr Flow), Track 04 · Livelihoods & Small Business.
-=======
-Entry for **India Runs on Voice** (Scaler × Wispr Flow), Track 04 · Livlihoods & Small Business.
->>>>>>> Stashed changes
 
 ## Run it (one command, no keys needed)
 
